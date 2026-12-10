@@ -1,0 +1,15 @@
+{
+  "client_name": "LifeOS",
+  "client_uri": "https://lifeos.co.nz",
+  "redirect_uris": [
+    "https://api.lifeos.co.nz/api/v1/integrations/budgetbakers/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "client_secret_post",
+  "scope": "read"
+}
