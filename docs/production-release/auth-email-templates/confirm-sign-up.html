@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="supported-color-schemes" content="dark">
+  <title>Verify your email for LifeOS</title>
+</head>
+<body bgcolor="#101b2b" style="margin:0;padding:0;background-color:#101b2b;color:#eeeae2;font-family:Arial,sans-serif;">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Your LifeOS email verification code is inside.</div>
+
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#101b2b">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <!--[if mso]><table role="presentation" width="540" cellspacing="0" cellpadding="0" border="0"><tr><td><![endif]-->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#152235"
+               style="max-width:540px;border:1px solid #304056;border-radius:16px;">
+          <tr>
+            <td style="padding:24px 28px;border-bottom:1px solid #304056;">
+              <a href="{{ .SiteURL }}" style="color:#eeeae2;text-decoration:none;">
+                <img src="https://lifeos.co.nz/assets/lifeos/logo-email.png"
+                     width="36" height="36" alt="" style="border:0;vertical-align:middle;">
+                <span style="padding-left:8px;vertical-align:middle;font-size:20px;font-weight:bold;">LifeOS</span>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:28px 28px 32px;">
+              <h1 style="margin:0 0 12px;color:#eeeae2;font-family:Georgia,serif;font-size:36px;font-weight:normal;line-height:1.15;">Verify your email</h1>
+              <p style="margin:0 0 24px;color:#9aaabe;font-size:16px;line-height:1.55;">Enter this one-time code in LifeOS to confirm your email address.</p>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#172537" style="padding:18px 12px;border:1px solid #40516a;border-radius:8px;">
+                    <p style="margin:0 0 8px;color:#9aaabe;font-size:13px;line-height:1.4;">Verification code</p>
+                    <p style="margin:0;color:#eeeae2;font-family:'Courier New',monospace;font-size:30px;font-weight:bold;line-height:1.3;letter-spacing:4px;">{{ .Token }}</p>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:24px 0 0;color:#9aaabe;font-size:14px;line-height:1.55;">If you didn’t start signing up, you can ignore this email.</p>
+            </td>
+          </tr>
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
